@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyMate Pro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Tajawal', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(225deg, #e6f2ff, #f0e6ff, #e6f2ff);
+      background-size: 500% 500%;
+      animation: gradientBG 24s ease infinite;
+      color: #0d0d0d;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    header {
+      text-align: center;
+      padding: 90px 20px 70px;
+    }
+
+    header img {
+      width: 240px;
+      margin-bottom: 30px;
+      filter: drop-shadow(0 8px 16px rgba(42, 127, 255, 0.2));
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: #0d0d0d;
+    }
+
+    header p {
+      font-size: 1.35rem;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      color: #333;
+    }
+
+    .btn {
+      padding: 14px 48px;
+      font-size: 1.25rem;
+      border: none;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      color: #0d0d0d;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.35s ease;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.09);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      background: rgba(255, 255, 255, 0.45);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.13);
+    }
+
+    #download-msg {
+      margin-top: 22px;
+      font-weight: bold;
+      font-size: 1.15rem;
+      color: #2a7fff;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      padding: 40px 0 60px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-radius: 24px;
+      padding: 36px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.08);
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.4);
+      border-color: rgba(255, 255, 255, 0.8);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .card img {
+      width: 90px;
+      height: 90px;
+      margin-bottom: 22px;
+      object-fit: contain;
+    }
+
+    .card h2 {
+      font-size: 1.45rem;
+      margin-bottom: 18px;
+      font-weight: 700;
+      color: #0d0d0d;
+    }
+
+    .card p {
+      font-size: 1.08rem;
+      color: #333;
+      line-height: 1.65;
+    }
+
+    .telegram-section {
+      text-align: center;
+      padding: 30px 0 50px;
+    }
+
+    .telegram-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 1.35rem;
+      color: #0d0d0d;
+      text-decoration: none;
+      padding: 18px 44px;
+      background: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 22px;
+      font-weight: 600;
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+    }
+
+    .telegram-link:hover {
+      transform: scale(1.04);
+      background: rgba(255, 255, 255, 0.45);
+      border-color: rgba(255, 255, 255, 0.85);
+      box-shadow: 0 14px 44px rgba(0, 0, 0, 0.15);
+    }
+
+    .telegram-link img {
+      width: 32px;
+      height: 32px;
+    }
+
+    @media (max-width: 768px) {
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      header img {
+        width: 180px;
+      }
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <img src="https://i.ibb.co/DH3HDvXY/1000053149-removebg-preview.png" alt="StudyMate Pro Logo" />
+      <h1>StudyMate Pro</h1>
+      <p>رفيقك الدراسي الأمثل لتنظيم الوقت وزيادة التركيز وتحقيق أفضل النتائج</p>
+      <button class="btn" id="download-btn">تحميل التطبيق</button>
+      <p id="download-msg"></p>
+    </header>
+
+    <div class="features-grid">
+      <div class="card">
+        <img src="https://img.icons8.com/?size=100&id=UpnwZDa50fGv&format=png&color=2a7fff" alt="تنظيم الوقت" />
+        <h2>تنظيم الوقت بفعالية</h2>
+        <p>تحكم في يومك بالكامل: النوم، اللعب، الرياضة، المهام والمراجعات، لترتقي بإنتاجيتك وتنجز أكثر في وقت أقل بطريقة ممتعة وسلسة.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/?size=100&id=JqFP89u5slPn&format=png&color=2a7fff" alt="أدوات الدراسة" />
+        <h2>أدوات الدراسة الذكية</h2>
+        <p>حاسبة تحويلات شاملة، مترجم، وذكاء اصطناعي يساعدك على حل الأسئلة وفهم الدروس بسرعة وكفاءة.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/?size=100&id=dWFJGQYzOgpd&format=png&color=2a7fff" alt="عارض الكتب" />
+        <h2>عارض الكتب والمناهج</h2>
+        <p>تصفح المناهج السورية بصيغة PDF بسهولة، واحتفظ بكل كتبك ودروسك في مكان واحد لتسهيل المراجعة والتحضير للامتحانات.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/?size=100&id=TDweCFuioxNi&format=png&color=2a7fff" alt="التسميع الصوتي" />
+        <h2>التسميع الصوتي الذكي</h2>
+        <p>يمكنك إعطاء نص (عربي أو أجنبي) لتسمعه بصوتك. إذا أخطأت في كلمة أثناء التسميع، يخبرك بالتحديد عن الخطأ. ويقرأ لك الكلمات الغريبة      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/?size=100&id=iGidkirNyDn6&format=png&color=2a7fff" alt="التركيز" />
+        <h2>التركيز على الدراسة</h2>
+        <p>اقفل التطبيقات الملهية مثل يوتيوب وفيسبوك وإنستغرام أثناء أوقات الدراسة، وابقَ مركزًا على ما يهمك.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/?size=100&id=7Ego1HgHexLw&format=png&color=2a7fff" alt="السعر" />
+        <h2>السعر</h2>
+        <p>نسخة مدى الحياة: 50,000 ليرة سورية فقط – استثمر في مستقبلك الدراسي اليوم!</p>
+      </div>
+    </div>
+
+    <!-- Telegram with your custom icon -->
+    <div class="telegram-section">
+      <a href="https://t.me/studymate_pro" target="_blank" class="telegram-link">
+        <img src="https://img.icons8.com/?size=100&id=5mIvDYZUWDCF&format=png&color=2a7fff" alt="Telegram" />
+        انضم إلى قناتنا: @studymate_pro
+      </a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('download-btn').addEventListener('click', function () {
+      document.getElementById('download-msg').innerText = "قريبًا متاح للتحميل على جميع المنصات!";
+    });
+  </script>
+</body>
+</html>
